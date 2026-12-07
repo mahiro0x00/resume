@@ -8,6 +8,17 @@ export interface Achievement {
 
 export const achievements: Achievement[] = [
   {
+    date: "2026/10",
+    title: {
+      ja: "JPHACKS 2026",
+      en: "JPHACKS 2026",
+    },
+    award: {
+      ja: "審査員",
+      en: "Judge",
+    },
+  },
+  {
     date: "2025/11",
     title: {
       ja: "JPHACKS 2025",
