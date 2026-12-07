@@ -15,10 +15,10 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Mahiro Yoshie | Software Engineer",
-  description: "Director & CTO at Mahoroba Souken Inc., a company working on predictive maintenance of equipment through co-creation with industry partners and its own products.",
+  description: "まほろば創研株式会社 取締役CTO。設備の予知保全に向けて、ドメイン知識を持つ企業との共創案件や自社プロダクトを開発しています。",
   openGraph: {
     title: "Mahiro Yoshie | Software Engineer",
-    description: "Director & CTO at Mahoroba Souken Inc., a company working on predictive maintenance of equipment through co-creation with industry partners and its own products.",
+    description: "まほろば創研株式会社 取締役CTO。設備の予知保全に向けて、ドメイン知識を持つ企業との共創案件や自社プロダクトを開発しています。",
     type: "website",
   },
 };
